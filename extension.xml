@@ -2,7 +2,7 @@
 <software>
     <metadata>
         <name>eZ Newsletter</name>
-        <version>1.7.1</version>
+        <version>1.7.2</version>
         <copyright>Copyright (C) 1999 - 2011 eZ Systems AS, Copyright (C) 2012 - 2015 xrow GmbH, Copyright (C) 1998 - 2026 7x</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>https://github.com/se7enxweb/eznewsletter</info_url>
