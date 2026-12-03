@@ -447,3 +447,5 @@ eznewsletter_designs, ezapprove2, ezlabel and ezmailimport (as its old ezinfo.ph
 eznewsletteraddons extension. xrow GmbH maintained it from 2012 to 2015. Since 2024 7x
 (https://se7enx.com) maintains it for Exponential. The change history is in [ChangeLog](ChangeLog) and
 [Changelog.txt](Changelog.txt).
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by se7enxweb/cjw_newsletter).

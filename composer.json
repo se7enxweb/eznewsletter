@@ -44,6 +44,7 @@
         "ext-imap": "Needed by the check_bounce.php and email_subscribe.php cronjobs, which read bounces and subscribe or unsubscribe mails from a POP3 or IMAP mailbox."
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "se7enxweb/cjw_newsletter" },
         "exponential-extension-name": "eznewsletter",
         "ezpublish-legacy-extension-name": "eznewsletter",
         "installer-name": "eznewsletter"
